@@ -1,0 +1,19 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="Calley Automation Suite">
+
+    <test name="Calley Tests">
+
+        <classes>
+
+            <class name="com.automation.tests.RegistrationTest"/>
+
+            <class name="com.automation.tests.LoginTest"/>
+
+            <class name="com.automation.tests.ImportListTest"/>
+
+        </classes>
+
+    </test>
+
+</suite>
