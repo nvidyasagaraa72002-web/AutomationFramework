@@ -1,34 +1,49 @@
-# AutomationFramework Testing Assignment
+# AutomationFramework
 
 ## Project Description
-This project automates the basic functionalities of the Calley Team application using Selenium WebDriver, Java, TestNG, Maven, and Page Object Model (POM).
+
+This project automates the Calley application using Selenium WebDriver, Java, Maven and TestNG.
 
 ## Features Automated
-- User Registration
-- User Login
-- CSV Contact Import
+
+* User Registration
+* User Login
+* CSV Contact Import
 
 ## Technologies Used
-- Java
-- Selenium WebDriver
-- TestNG
-- Maven
-- Apache POI
-- Eclipse IDE
+
+* Java
+* Selenium WebDriver
+* TestNG
+* Maven
+* Apache POI
+* Eclipse IDE
 
 ## Project Structure
-- base
-- pages
-- tests
-- utils
+
+* base
+* pages
+* tests
+* utils
 
 ## Test Cases
+
 1. Registration Test
 2. Login Test
-3. Import Contact List using CSV
+3. Import List Test
+4. Excel Read Test
 
-## How to Run
-1. Clone the project.
-2. Open in Eclipse.
-3. Update ChromeDriver if required.
-4. Run the TestNG test classes.
+## Test Data
+
+* TestData.xlsx
+* numbers.csv
+
+## Note
+
+The Add Agent functionality could not be automated because the Agent Management page was not available in the provided account during testing.
+
+The implemented automation covers:
+
+* Registration
+* Login
+* CSV Import
